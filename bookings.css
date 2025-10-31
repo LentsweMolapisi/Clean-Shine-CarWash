@@ -1,0 +1,318 @@
+/* ========== CLEAN & SHINE — BOOKING PAGE ========== */
+
+/* Reset / Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e3f4f9;
+  color: #002f4b;
+}
+
+/* ========== TOP NAVBAR ========== */
+.top-navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #75c9e6;
+  padding: 10px 0;
+  flex-wrap: wrap;
+}
+
+.top-navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.top-navbar a:hover,
+.top-navbar a.active {
+  background-color: #3aaed9;
+}
+
+/* ========== PAGE LAYOUT ========== */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: calc(100vh - 60px);
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+  width: 25%;
+  background: url("Untitled-2.png") no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0;
+  position: relative;
+}
+
+.sidebar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(115, 193, 226, 0.75);
+  z-index: 1;
+}
+
+.sidebar * {
+  position: relative;
+  z-index: 2;
+}
+
+.sidebar-logo {
+  width: 140px;
+  height: auto;
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 30px;
+}
+
+.menu-icon span {
+  width: 35px;
+  height: 4px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+/* ========== MAIN CONTENT ========== */
+.main {
+  width: 75%;
+  background-color: #8dd2e6;
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* HEADER */
+.booking-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.booking-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.booking-header p {
+  font-size: 1rem;
+  color: #013a54;
+}
+
+/* ========== BOOKING FORM ========== */
+.booking-form-section {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 25px 35px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  margin-bottom: 40px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #a4d8e8;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #f9f9f9;
+}
+
+.form-group textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #3aaed9;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: center;
+  width: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #2f8db5;
+}
+
+/* ========== ALTERNATIVE BOOKING OPTIONS ========== */
+.booking-options {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.booking-options h3 {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  color: #013a54;
+}
+
+.options-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Booking Option Cards */
+.option-card {
+  background-color: #3aaed9;
+  color: white;
+  text-decoration: none;
+  width: 180px;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.option-card:hover {
+  background-color: #2f8db5;
+  transform: translateY(-5px);
+}
+
+.option-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.option-card p {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Add Submit Option Card */
+.option-card.submit-option {
+  background-color: #4e6371;
+}
+
+.option-card.submit-option:hover {
+  background-color: #384b56;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  font-weight: bold;
+  color: #002f4b;
+}
+
+.footer p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 1000px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px 0;
+  }
+
+  .main {
+    width: 100%;
+    padding: 30px 25px;
+  }
+
+  .booking-form-section,
+  .booking-options {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .location-btn {
+    width: 90px;
+    height: 90px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .top-navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .booking-header h2 {
+    font-size: 1.4rem;
+  }
+
+  .booking-form-section,
+  .booking-options {
+    padding: 15px;
+  }
+
+  .submit-btn {
+    width: 80%;
+  }
+
+  .option-card {
+    width: 140px;
+    height: 140px;
+  }
+
+  .location-btn {
+    width: 75px;
+    height: 75px;
+    font-size: 0.7rem;
+  }
+}
+

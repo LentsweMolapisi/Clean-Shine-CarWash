@@ -1,0 +1,282 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e3f4f9;
+  color: #002f4b;
+}
+
+/* ========== TOP NAVBAR (same as services) ========== */
+.top-navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #75c9e6;
+  padding: 10px 0;
+  flex-wrap: wrap;
+}
+
+.top-navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.top-navbar a:hover,
+.top-navbar a.active {
+  background-color: #3aaed9;
+}
+
+/* ========== PAGE LAYOUT ========== */
+.container {
+  display: flex;
+  min-height: calc(100vh - 60px);
+}
+
+/* ======= SIDEBAR ======= */
+.sidebar {
+  width: 25%;
+  background: url("Untitled-2.png") no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0;
+  position: relative;
+}
+
+.sidebar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(115, 193, 226, 0.75);
+  z-index: 1;
+}
+
+.sidebar * {
+  position: relative;
+  z-index: 2;
+}
+
+.sidebar-logo {
+  width: 140px;
+  height: auto;
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 30px;
+}
+
+.menu-icon span {
+  width: 35px;
+  height: 4px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+/* Circular Location Button */
+.location-btn {
+  background-color: #4e6371;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.location-btn:hover {
+  background-color: #384b56;
+}
+
+/* ======= MAIN CONTENT ======= */
+.main {
+  width: 75%;
+  background-color: #8dd2e6;
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.membership-content h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.membership-header p {
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 40px;
+  color: #013a54;
+}
+
+/* ======= MEMBERSHIP FORM ======= */
+.membership-form-section {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 25px 35px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  margin-bottom: 50px;
+}
+
+.membership-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #a4d8e8;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #f9f9f9;
+}
+
+.form-group textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #3aaed9;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: center;
+  width: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #2f8db5;
+}
+
+/* ======= BENEFITS SECTION ======= */
+.membership-benefits {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 25px 35px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.membership-benefits h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.membership-benefits ul {
+  list-style: none;
+}
+
+.membership-benefits li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* ======= FOOTER ======= */
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  font-weight: bold;
+  color: #002f4b;
+}
+
+.footer p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 1000px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px 0;
+  }
+
+  .main {
+    width: 100%;
+    padding: 30px 25px;
+  }
+
+  .location-btn {
+    width: 90px;
+    height: 90px;
+    font-size: 0.8rem;
+  }
+
+  .submit-btn {
+    width: 70%;
+  }
+}
+
+@media (max-width: 600px) {
+  .top-navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .membership-header h2 {
+    font-size: 1.4rem;
+  }
+
+  .membership-form-section,
+  .membership-benefits {
+    padding: 15px;
+  }
+
+  .submit-btn {
+    width: 85%;
+  }
+
+  .location-btn {
+    width: 75px;
+    height: 75px;
+    font-size: 0.7rem;
+  }
+}

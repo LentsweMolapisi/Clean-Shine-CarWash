@@ -1,0 +1,208 @@
+/* ======== RESET & BASE ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e3f4f9;
+  color: #002f4b;
+}
+
+/* ======== NAVBAR ======== */
+.top-navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #75c9e6;
+  padding: 10px 0;
+  flex-wrap: wrap;
+}
+
+.top-navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.top-navbar a:hover,
+.top-navbar a.active {
+  background-color: #3aaed9;
+}
+
+/* ======== LAYOUT ======== */
+.container {
+  display: flex;
+  min-height: calc(100vh - 60px);
+}
+
+/* ======== SIDEBAR ======== */
+.sidebar {
+  width: 25%;
+  background: url("carwash_bg.jpg") no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0;
+  position: relative;
+}
+
+.sidebar::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(117, 201, 230, 0.8);
+  z-index: 1;
+}
+
+.sidebar * {
+  position: relative;
+  z-index: 2;
+}
+
+.sidebar-logo {
+  width: 140px;
+  height: auto;
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 30px;
+}
+
+.menu-icon span {
+  width: 35px;
+  height: 4px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+
+/* ======== MAIN CONTENT ======== */
+.main {
+  width: 75%;
+  background-color: #8dd2e6;
+  padding: 50px 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.services-header p {
+  font-size: 1rem;
+  color: #013a54;
+}
+
+/* ======== TABLES ======== */
+.service-section {
+  margin-bottom: 40px;
+}
+
+.service-section h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.pricing-table th,
+.pricing-table td {
+  border: 1px solid #b3e0ed;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.pricing-table th {
+  background-color: #5bc0de;
+  color: white;
+}
+
+.pricing-table tr:nth-child(even) {
+  background-color: #f4f9fb;
+}
+
+/* ======== FOOTER ======== */
+.footer {
+  text-align: center;
+  font-weight: bold;
+  color: #002f4b;
+  margin-top: 50px;
+}
+
+.footer p {
+  margin-bottom: 10px;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 1000px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px 0;
+  }
+
+  .main {
+    width: 100%;
+    padding: 30px 25px;
+  }
+
+  .location-btn {
+    width: 90px;
+    height: 90px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .top-navbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .pricing-table th,
+  .pricing-table td {
+    padding: 8px;
+    font-size: 0.85rem;
+  }
+
+  .services-header h2 {
+    font-size: 1.4rem;
+  }
+
+  .location-btn {
+    width: 75px;
+    height: 75px;
+    font-size: 0.7rem;
+  }
+}
+
